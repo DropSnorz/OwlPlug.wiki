@@ -17,7 +17,7 @@ This documentation is incomplete. All contributions are welcomed.
 * [Installation](Installation)
 * Manage Plugins
 * Setup Stores
-* [Troubleshooting](Troobleshooting)
+* [Troubleshooting](Troubleshooting)
 
 ### Developer Documentation
 * Environment Setup
