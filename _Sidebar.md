@@ -1,4 +1,7 @@
 * Home
+* **Getting Started**
+    * [Installation](Installation)
+    * [Basic Configuration](Configuration)
 * **User Guide**
     * [Installation](Installation)
     * Manage Plugins

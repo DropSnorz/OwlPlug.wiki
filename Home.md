@@ -11,7 +11,7 @@ This documentation is incomplete. All contributions are welcomed.
 
 ### Getting Started
 * [Installation](Installation)
-* Basic Configuration
+* [Basic Configuration](Configuration)
 
 ### User Documentation
 * [Installation](Installation)

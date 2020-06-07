@@ -1,10 +1,5 @@
 
-# Installation
-
-## Windows
-
-
-### Windows & MacOS
+# Windows & MacOS
 
 **Requirements**: Windows 7 (64 bit) or later, macOS Sierra or later.
 
