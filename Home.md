@@ -18,6 +18,7 @@ This documentation is incomplete. All contributions are welcomed.
 * Manage Plugins
 * Setup Stores
 * [Troubleshooting](Troubleshooting)
+* [Unscannable Plugins](Unscannable-Plugins)
 
 ### Developer Documentation
 * Environment Setup

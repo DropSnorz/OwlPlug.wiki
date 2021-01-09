@@ -7,5 +7,6 @@
     * Manage Plugins
     * Setup Stores
     * [Troubleshooting](Troubleshooting)
+    * [Unscannable Plugins](Unscannable-Plugins)
 * **Developer Guide**
     * Environment Configuration
