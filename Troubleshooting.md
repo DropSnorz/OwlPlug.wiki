@@ -1,7 +1,7 @@
 
 # Common errors
 
-## "OwlPlug is damaged and can't be opened" on macOS Catalina
+## "OwlPlug is damaged and can't be opened" on macOS
 
 Long even before Catalina macOS has been marking files that are downloaded from the internet with a filesystem attribute. It seems that from 10.5 (Leopard) a File Quarantine was introduced. However, from Catalina and up, it seems the protection has been upgraded and you won't be able to simply run anything you've downloaded. [More info here](https://blog.verslu.is/development/appnamis-damaged-and-cant-be-opened-you-should-move-it-to-the-bin/)
 
