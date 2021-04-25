@@ -35,16 +35,16 @@ OwlPlug.exe | MORE
 
 # Common debug operations
 
-## Access application logs
+## Retrieve application logs
 
-Log are stored on the OwlPlug workspace in user home directory.
+Logs are stored on the OwlPlug workspace in user home directory.
 
 Windows
 ```
 C:/Users/{you}/.owlplug/logs
 ```
 
-MacOs
+MacOS
 ```
 /home/{you}/.owlplug/logs
 ```
