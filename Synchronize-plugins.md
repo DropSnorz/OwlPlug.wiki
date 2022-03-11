@@ -15,10 +15,13 @@ Configured directories are used during the synchronization to find your plugins.
 
 By enabling *Native Discovery*, Owlplug will load plugins to extract metadata (version, manufacturer, category, uid, etc...).  OwlPlug works like a DAW by preloading each plugin during the synchronize task. Without *Native Discovery* enabled, OwlPlug will try to extract metadata using other sources if available (plist files, filesystem data, ...)
 
-Different Native Discovery implementations are available:
+Different Native Discovery implementations, called *Native Loaders*, are available.
 
-|Name|Properties|Description|
-| ---|--------- | --------- |
-|**OwlPlug JNI**| 🟢 fast <br> 🔴 unsafe | OwlPlug load plugins like a DAW using a native JNI bridge. The scan is fast but a plugin crash will crash OwlPlug too. |
-|**OwlPlug Scanner**| 🟢 safe <br> 🔴 slow <br> ⚪ Antivirus sensible | OwlPlug extract plugin metadata using a native subprocess. A plugin crash or stuck will not break OwlPlug. Some antivirus may warn or block the subprocess execution. |
-|**No Scanner** | ⚪ No metadata extracted | Plugin is not pre-loaded. Some part of OwlPlug native layer is called but will produce the same output result as if Native Discovery was disabled. This is mainly used for native debugging purposes. |
+|Loader|Properties|Description|
+| -----|--------- | --------- |
+|**OwlPlug JNI**| 🟢 fast <br> 🔴 unsafe | OwlPlug loads plugins like a DAW using a native JNI bridge. The scan is fast but a plugin crash will crash OwlPlug too. |
+|**OwlPlug Scanner**| 🟢 safe <br> 🔴 slow <br> ⚪ Antivirus sensible | OwlPlug extracts plugin metadata using a native subprocess. A plugin crash or stuck will not break OwlPlug. Some antivirus may warn or block the subprocess execution. |
+|**No Scanner** | ⚪ No metadata extracted | Plugin is not pre-loaded. Some parts of OwlPlug native layer is called but will produce the same output result as if Native Discovery was disabled. This is mainly used for native debugging purposes or if no other loader is available. |
+
+*Native Loaders* are initialized during application boot. If a loader fails to start, it will not be available to pick up in *Options* tab. You can find the failure cause in OwlPlug logs, check [Troubleshooting page](../Troubleshooting#common-debug-operations) for more details.
+
