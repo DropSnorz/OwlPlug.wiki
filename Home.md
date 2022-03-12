@@ -7,7 +7,7 @@ Welcome to the OwlPlug documentation
 </sup>
 </p>
 
-This documentation is incomplete. All contributions are welcomed.
+This documentation is a work in progress. All contributions are welcomed.
 
 ### Getting Started
 * [Installation](Installation)
@@ -15,7 +15,7 @@ This documentation is incomplete. All contributions are welcomed.
 
 ### User Documentation
 * [Installation](Installation)
-* Manage Plugins
+* [Synchronize plugins](Synchronize-plugins)
 * Setup Stores
 * [Troubleshooting](Troubleshooting)
 * [Unscannable Plugins](Unscannable-Plugins)

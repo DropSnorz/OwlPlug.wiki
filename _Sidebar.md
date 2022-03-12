@@ -4,7 +4,7 @@
     * [Basic Configuration](Configuration)
 * **User Guide**
     * [Installation](Installation)
-    * Manage Plugins
+    * [Synchronize plugins](Synchronize-plugins)
     * Setup Stores
     * [Troubleshooting](Troubleshooting)
     * [Unscannable Plugins](Unscannable-Plugins)

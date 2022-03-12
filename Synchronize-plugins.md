@@ -15,6 +15,8 @@ Configured directories are used during the synchronization to find your plugins.
 
 By enabling *Native Discovery*, Owlplug will load plugins to extract metadata (version, manufacturer, category, uid, etc...).  OwlPlug works like a DAW by preloading each plugin during the synchronize task. Without *Native Discovery* enabled, OwlPlug will try to extract metadata using other sources if available (plist files, filesystem data, ...)
 
+![plugin-metadata](resources/img/plugin-metadata.png)
+
 Different Native Discovery implementations, called *Native Loaders*, are available.
 
 |Loader|Properties|Description|
