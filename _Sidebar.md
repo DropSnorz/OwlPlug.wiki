@@ -5,7 +5,7 @@
 * **User Guide**
     * [Installation](Installation)
     * [Synchronize plugins](Synchronize-plugins)
-    * Setup Stores
+    * [Setup plugins sources](Remote-plugin-sources)
     * [Troubleshooting](Troubleshooting)
     * [Unscannable Plugins](Unscannable-Plugins)
 * **Developer Guide**

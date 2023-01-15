@@ -16,7 +16,7 @@ This documentation is a work in progress. All contributions are welcomed.
 ### User Documentation
 * [Installation](Installation)
 * [Synchronize plugins](Synchronize-plugins)
-* Setup Stores
+* [Setup plugins sources](Remote-plugin-sources)
 * [Troubleshooting](Troubleshooting)
 * [Unscannable Plugins](Unscannable-Plugins)
 
