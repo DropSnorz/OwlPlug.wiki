@@ -9,6 +9,15 @@ Open a Terminal and run the following command:
 
 `sudo xattr -rd com.apple.quarantine /Applications/OwlPlug.app/`
 
+Restrictions for **macOS Ventura** users are far heavier for non-notarized app. The procedure seems to be the following for **Ventura** (but needs confirmation)
+- Attempting to run OwlPlug may show a window explaining it cannot be opened because "Apple cannot check it for malicious software." Click **Ok**.
+- Open **System Preferences** and select **Security & Privacy**.
+- If the padlock in the bottom left is locked, **click** it and **authenticate** to unlock it.
+- Next to the message explaining the app "was blocked from use because it is not from an identified developer," click **Open Anyway**.
+- Close **System Preferences**.
+- Run the app.
+- A notice will reiterate the warning about an inability to check if it is malicious each time you run the app. Click Open.
+
 
 ## Error message on startup: OwlPlug is already running
 
