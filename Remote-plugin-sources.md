@@ -1,5 +1,3 @@
-:warning: ** Only for OwlPlug 1.230.0 and later**
-
 ## Explore and download Plugins
 
 OwlPlug can be connected to several remote sources to download plugins. A Remote Source is a collection of downloadable plugins that can be installed locally. OwlPlug can be configured to use any compatible third-party store in *Explore* Tab > *Sources* > *Add a new source...*.
@@ -20,7 +18,7 @@ Studiorack registry plugins for OwlPlug.
 * kind : `registry`
 * feed: OwlPlug & Studiorack
 * host: Github
-* url : `https://owlplug.github.io/studiorack-registry-adapter/registry.min.json` 
+* url : `https://owlplug.github.io/owlplug-studiorack-registry/registry.min.json` 
 
 
 ### Krakli plugin Store
