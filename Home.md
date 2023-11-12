@@ -17,6 +17,7 @@ This documentation is a work in progress. All contributions are welcomed.
 * [Installation](Installation)
 * [Synchronize plugins](Synchronize-plugins)
 * [Setup plugins sources](Remote-plugin-sources)
+* [Projects and DAW Support](Projects-and-DAW-Support)
 * [Troubleshooting](Troubleshooting)
 * [Unscannable Plugins](Unscannable-Plugins)
 
