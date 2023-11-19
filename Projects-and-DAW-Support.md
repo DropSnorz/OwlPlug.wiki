@@ -17,7 +17,7 @@ These DAWs are currently **not supported** by OwlPlug. Refer to the related issu
 | DAW | Issue |
 |-----|----|
 | Pro Tools | https://github.com/DropSnorz/OwlPlug/issues/215 |
-| Cubase | *Coming soon* |
+| Cubase | https://github.com/DropSnorz/OwlPlug/issues/218 |
 | Logic Pro | https://github.com/DropSnorz/OwlPlug/issues/216 |
 | Reaper| *Coming soon* |
-| Studio One | *Coming soon* |
+| Studio One | https://github.com/DropSnorz/OwlPlug/issues/217 |
