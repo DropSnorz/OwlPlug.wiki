@@ -28,8 +28,15 @@ If any OwlPlug process are running, check logs to identify the conflict.
 
 ## Error message on startup: Failed to launch JVM
 
-Antivirus may disrupt application startup and execution.
-Owlplug may also require to be run as Administrator on Windows depending local security policies. 
+1. Antivirus may disrupt application startup and execution.
+2. Owlplug may also need to be run as Administrator on Windows depending on the local security policies.
+3. The application state might be corrupted; in that case, reset the data by removing the following files:
+  - On Windows
+    - `C:/Users/{you}/.owlplug/owlplug.db` (if present)
+    - `C:/Users/{you}/.owlplug/owlplug.mv.db`(if present)
+  - On Linux / MacOS
+    - `/home/{you}/.owlplug/owlplug.db` (if present)
+    - `/home/{you}/.owlplug/owlplug.mv.db`(if present)
 
 ## Crash during a plugin Scan / Sync
 
@@ -55,7 +62,7 @@ Windows
 C:/Users/{you}/.owlplug/logs
 ```
 
-MacOS
+Linux and MacOS
 ```
 /home/{you}/.owlplug/logs
 ```
