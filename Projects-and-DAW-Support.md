@@ -21,3 +21,4 @@ These DAWs are currently **not supported** by OwlPlug. Refer to the related issu
 | Cubase | https://github.com/DropSnorz/OwlPlug/issues/218 |
 | Logic Pro | https://github.com/DropSnorz/OwlPlug/issues/216 |
 | Studio One | https://github.com/DropSnorz/OwlPlug/issues/217 |
+| FL Studio | https://github.com/DropSnorz/OwlPlug/issues/309 |
