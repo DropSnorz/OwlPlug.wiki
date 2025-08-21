@@ -9,5 +9,6 @@
     * [Projects and DAW Support](Projects-and-DAW-Support)
     * [Troubleshooting](Troubleshooting)
     * [Unscannable Plugins](Unscannable-Plugins)
+    * [Telemetry](Telemetry)
 * **Developer Guide**
     * Environment Configuration

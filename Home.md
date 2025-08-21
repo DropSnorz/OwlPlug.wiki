@@ -20,6 +20,8 @@ This documentation is a work in progress. All contributions are welcomed.
 * [Projects and DAW Support](Projects-and-DAW-Support)
 * [Troubleshooting](Troubleshooting)
 * [Unscannable Plugins](Unscannable-Plugins)
+* [Telemetry](Telemetry)
+
 
 ### Developer Documentation
 * Environment Setup
