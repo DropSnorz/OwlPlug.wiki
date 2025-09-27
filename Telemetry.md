@@ -1,10 +1,12 @@
 # Telemetry
 
-OwlPlug collects **diagnostic telemetry data** to monitor application behavior, detect errors, and improve overall stability.  
+OwlPlug collects **diagnostic telemetry data** to monitor application behavior, detect errors, and improve overall stability. 
 
 Telemetry is **optional** and can be disabled at any time in the **Options** tab of the application.
 
-All telemetry data are sent to the [Mixpanel EU](https://mixpanel.com/home/) infrastructure. Data are automatically deleted **5 years after ingestion**.
+All telemetry data is sent to the [Mixpanel EU](https://mixpanel.com/home/) infrastructure. Data are automatically deleted **5 years after ingestion**.
+
+For all events, the app redacts information, like user file paths, if found in error/stacktraces, **before** sending it over the network.
 
 ## Events
 
