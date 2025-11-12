@@ -1,15 +1,23 @@
 
-On the **Plugins** tab, the **Sync** button can be used to display or refresh the list of installed plugins. The synchronize task read files installed on configured directories and extract plugins metadata.
+In the **Plugins** tab, the **Sync** button can be used to display or refresh the list of installed plugins. The synchronize task read files installed on configured directories and extract plugins metadata.
 
 Various parameters are related to the Synchronize task
 
 ### Plugin types and directories
 
-OwlPlug can be configured to only scan some formats of plugins: VST2, VST3, AU
+OwlPlug can be configured to only scan some formats of plugins: VST2, VST3, AU, LV2.
 
 For each plugin format, a main directory can be defined. The main directory can be seen as a preferred location. Unlimited additional directories can be configured for each format.
 
 Configured directories are used during the synchronization to find your plugins.
+
+### Plugin state
+
+After plugin scan, detected plugins can be in following [state](https://github.com/DropSnorz/OwlPlug/blob/master/owlplug-client/src/main/java/com/owlplug/plugin/model/PluginState.java):
+* **Active** - Plugin has been detected and recognized as compatible with the current system by [Native Discovery](#native-discovery).
+* **Installed** - Plugin detected, but without statement about plugin compatibility (Another CPU arch, OS support, broken plugin or Native Discovery disabled)
+* **Disabled** - Plugin is disabled (with `.disabled` file extension)
+* **Unstable** - Plugin is unstabe and last scan attempt crashed the app.
 
 ### Native discovery
 
