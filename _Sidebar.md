@@ -4,7 +4,7 @@
     * [Basic Configuration](Configuration)
 * **User Guide**
     * [Installation](Installation)
-    * [Synchronize plugins](Synchronize-plugins)
+    * [Scan plugins](Scan-plugins)
     * [Setup plugins sources](Remote-plugin-sources)
     * [Projects and DAW Support](Projects-and-DAW-Support)
     * [Troubleshooting](Troubleshooting)
