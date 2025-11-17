@@ -1,7 +1,7 @@
 
-In the **Plugins** tab, the **Sync** button can be used to display or refresh the list of installed plugins. The synchronize task read files installed on configured directories and extract plugins metadata.
+In the **Plugins** tab, the **Scan** button can be used to display or refresh the list of installed plugins. The scan task read files installed on configured directories and extract plugins metadata.
 
-Various parameters are related to the Synchronize task
+Various parameters are related to the scan task
 
 ### Plugin types and directories
 
@@ -9,7 +9,7 @@ OwlPlug can be configured to only scan some formats of plugins: VST2, VST3, AU, 
 
 For each plugin format, a main directory can be defined. The main directory can be seen as a preferred location. Unlimited additional directories can be configured for each format.
 
-Configured directories are used during the synchronization to find your plugins.
+Configured directories are used during the scan to find your plugins.
 
 ### Plugin state
 
@@ -21,7 +21,7 @@ After plugin scan, detected plugins can be in following [state](https://github.c
 
 ### Native discovery
 
-By enabling *Native Discovery*, Owlplug will load plugins to extract metadata (version, manufacturer, category, uid, etc...).  OwlPlug works like a DAW by preloading each plugin during the synchronize task. Without *Native Discovery* enabled, OwlPlug will try to extract metadata using other sources if available (plist files, filesystem data, ...)
+By enabling *Native Discovery*, Owlplug will load plugins to extract metadata (version, manufacturer, category, uid, etc...).  OwlPlug works like a DAW by preloading each plugin during the scan task. Without *Native Discovery* enabled, OwlPlug will try to extract metadata using other sources if available (plist files, filesystem data, ...)
 
 ![plugin-metadata](resources/img/plugin-metadata.png)
 

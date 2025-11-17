@@ -38,7 +38,7 @@ If any OwlPlug process are running, check logs to identify the conflict.
     - `/home/{you}/.owlplug/owlplug.db` (if present)
     - `/home/{you}/.owlplug/owlplug.mv.db`(if present)
 
-## Crash during a plugin Scan / Sync
+## Crash during a plugin Scan
 
 When *Native Discovery* is enabled in *Options*, plugins are deeply scanned to retrieve metadata. If something bad happen during metadata discovery, the entire application will crash. This is a known issue in OwlPlug (and some DAWs when you try to load a corrupted plugin)
 
