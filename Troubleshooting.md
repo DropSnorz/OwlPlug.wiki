@@ -46,9 +46,18 @@ To retrieve which plugin is responsible of the crash, you can change OwlPlug log
 
 You can also try to run OwlPlug from a terminal to catch logs produced on STDOUT by native components and plugins. 
 
-Windows
+**Windows**
+
 ```
 OwlPlug.exe | MORE
+```
+
+**MacOS (DMG)**
+
+Open terminal (`command` + `T`) and type
+
+```
+/Applications/OwlPlug.app/Contents/MacOs/OwlPlug
 ```
 
 # Common debug operations
