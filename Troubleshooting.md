@@ -71,9 +71,14 @@ Windows
 C:/Users/{you}/.owlplug/logs
 ```
 
-Linux and MacOS
+Linux
 ```
 /home/{you}/.owlplug/logs
+```
+
+MacOS
+```
+/Users/{you}/.owlplug/logs
 ```
 
 ## Increase log level
