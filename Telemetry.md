@@ -13,7 +13,7 @@ For all events, the app redacts information, like user file paths, if found in e
 Each event includes the following common properties:
 - `distinctId` - Randomly generated identifier for the current installation
 - `appVersion` - OwlPlug version currently running
-- `platformTag` - Operating System identifier
+- `systemTag` - Operating System identifier
 
 ### Event: `/Startup`
 Sent each time the application starts.
@@ -36,6 +36,21 @@ Sent when the previous OwlPlug execution crashed during a plugin scan.
 Sent when a background task fails.  
 
 **Additional properties:**
-- `taskName` – Name of the failing task  
-- `error` – Short error message derived from the stack trace  
-- `stacktrace` – Full error stack trace
+- `taskName` – Name of the failing task
+- `taskClass` - Name of the task class in the code.
+- `errorClass` - Name of the error class.
+- `error` – Short error message derived from the stack trace
+- `rootCauseClass` – Root cause class name
+- `rootCauseMessage` – Root cause error message
+
+### Event: `/Error/StartupFailure`
+
+Sent when a background task fails.  
+
+**Additional properties:**
+- `errorClass` - Name of the error class.
+- `error` – Short error message derived from the stack trace.
+- `phase` - Startup phase.
+- `rootCauseClass` – Name of the root cause class.
+- `rootCauseMessage` - Root cause error message from stack trace.
+
